@@ -1,39 +1,69 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TEMPLATE: copy this file to your_game/index.html, then replace every YOUR_GAME and [Your name] -->
-  <title>Hobble_hiker- ARIA</title>
-  <meta name="description" content="One sentence about your game.">
-  <!-- This path works once the file is in your_game/ -->
+
+  <title>Hobble Hiker - Aria</title>
+  <meta name="description" content="Follow Geoffrey on an adventure through the wilderness in Hobble Hiker.">
+
   <link rel="stylesheet" href="../css/style.css">
+
   <style>
-    /* Project page additions. Students can change these or delete them. */
-    main img { max-width: 100%; border-radius: 12px; border: none; }
+    main img {
+      max-width: 100%;
+      border-radius: 12px;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 35px 20px;
+    }
+
+    .hero img {
+      width: 100%;
+      max-width: 850px;
+      margin-top: 15px;
+    }
+
+    .screenshots {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 15px;
+    }
+
+    .screenshots img {
+      width: 100%;
+    }
+
     .game-embed {
       width: 100%;
-      height: auto;
-      aspect-ratio: 1820 / 1024;   /* change to your game's width / height */
+      aspect-ratio: 1820 / 1024;
       min-height: 300px;
       border: 1px solid var(--line);
       border-radius: var(--radius);
-      background: var(--card);
     }
+
     .button {
       display: inline-block;
-      font-family: var(--mono);
       font-weight: bold;
       background: var(--accent);
       color: var(--on-accent);
       padding: 10px 18px;
       border-radius: 8px;
       text-decoration: none;
-      margin-right: 8px;
+    }
+
+    video {
+      width: 100%;
+      border-radius: 12px;
     }
   </style>
 </head>
+
 <body>
+
   <input type="checkbox" id="dark-mode-toggle">
   <label for="dark-mode-toggle">🌙 Dark mode</label>
 
@@ -47,50 +77,137 @@
   </header>
 
   <main>
-    <section class="card">
-      <h2>About</h2>
-      <p>Hobble Hiker is about a hiker named Geoffrey who is going on a journey. He will choose his path, making sure he navigates the trail safely.</p>
+
+    <!-- HERO SECTION -->
+    <section class="card hero">
+      <h2>Hobble Hiker</h2>
+
+      <p><strong>Created by: Aria, Noah, and Hudson</strong></p>
+
+      <!-- Replace with your best game screenshot or poster -->
+      <img src="Opening_scene.png"
+           alt="Hobble Hiker game poster">
+
+      <p><em>Not all who hobble are lost</em>
     </section>
 
-    <section class="card">
-      <h2>Team Credits</h2>
-      <ul>
-        <li>Designer: Aria</li>
-        <li>Programmer: Noah</li>
-        <li>Art: Hudson and the asset pack in Gdevelop </li>
-      </ul>
-    </section>
 
+    <!-- GAME DESCRIPTION -->
     <section class="card">
-      <h2>Gameplay</h2>
-      <img src="Choice2_scene.png" alt="Text: you have lost your map. either choose retrace your steps or continue along the path">
-      <img src="Opening_scene.png" alt="Main charactor is standing on the ground in Normal_scene1">
-     <img src="Choice1_berries_scene.png" alt="The Charactor is standing next to a berry bush">
-      <img src="Controls_scene.png" alt="TheCharactor is standing next to a berry bush">
+      <h2>About the Game</h2>
+      <hr>
 
-    </section>
-
-    <section class="card">
-      <h2>Trailer</h2>
-      <!-- Add your trailer here. For a YouTube trailer, use the embed link:
-      <iframe width="100%" height="400" src="https://www.youtube.com/embed/VIDEO_ID" title="YOUR_GAME trailer"></iframe> -->
-      <p class="hint">Trailer coming soon.</p>
-    </section>
-
-    <section class="card">
-      <h2>Play now</h2>
-      <iframe class="game-embed" src="./game/" title="YOUR_GAME game" allowfullscreen></iframe>
       <p>
-        <a class="button" href="./game/" target="_blank">Play in a new tab</a>
+        Hobble Hiker is a hiking game about a hiker named Geoffrey
+        who is going on a journey through the wilderness.
+        Players must choose their own path and make decisions
+        to help Geoffrey navigate the trail safely.
+      </p>
+      
+      <p>
+        What makes the game cool is that every choice can lead
+        to a different situation. Players must think carefully
+        about their decisions to survive the adventure!
       </p>
     </section>
 
-    <p><a href="../work.html">← Back to My Work</a></p>
+
+    <!-- TEAM CREDITS -->
+    <section class="card">
+      <h2>Meet the Team</h2>
+      <hr>
+      <ul>
+        <li><strong>Designer:</strong> Aria</li>
+        <li><strong>Programmer:</strong> Noah</li>
+        <li><strong>Artist:</strong> Hudson and GDevelop asset pack</li>
+        <li><strong>Marketing:</strong> Noah</li>
+      </ul>
+    </section>
+
+<hr>
+    <!-- GAMEPLAY SCREENSHOTS -->
+    <section class="card">
+      <h2>Gameplay Screenshots</h2>
+    
+      <p>Here are some moments from Hobble Hiker!</p>
+
+      <div class="screenshots">
+
+        <div>
+          <img src="Opening_scene.png"
+               alt="Geoffrey starting his adventure">
+          <p><strong>1. The Beginning</strong></p>
+          <p>Geoffrey begins his hiking adventure.</p>
+        </div>
+
+        <div>
+          <img src="Choice1_berries_scene.png"
+               alt="Geoffrey standing beside a berry bush">
+          <p><strong>2. Berry Bush</strong></p>
+          <p>Geoffrey encounters berries along the trail.</p>
+        </div>
+
+        <div>
+          <img src="Choice2_scene.png"
+               alt="Player choosing what to do after losing the map">
+          <p><strong>3. Lost Map</strong></p>
+          <p>Geoffrey loses his map and must choose what to do.</p>
+        </div>
+
+        <div>
+          <img src="Controls_scene.png"
+               alt="Game controls screen">
+          <p><strong>4. Game Controls</strong></p>
+          <p>Learn how to control the game.</p>
+        </div>
+
+        <!-- Add a fifth screenshot here if you have one -->
+
+      </div>
+    </section>
+
+
+    <!-- TRAILER -->
+    <section class="card">
+      <h2>Game Trailer</h2>
+
+      <p>Watch the Hobble Hiker trailer!</p>
+
+      <!-- Make sure the video file is in this folder -->
+       <iframe 
+    width="560" 
+    height="315" 
+    src="https://www.youtube.com/embed/94ISuWGBsPY" 
+    title="YouTube video player" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+    allowfullscreen>
+  </iframe>
+    </section>
+
+
+
+<h2>Play now</h2>
+<iframe class="game-embed" src="./game/" title="YOUR_GAME game" allowfullscreen></iframe>
+<p>
+<a class="button" href="./game/" target="_blank">Play in a new tab</a>
+</p>
+</section>
+
+    <!-- BACK TO PORTFOLIO -->
+      <a href="../work.html" class="button">
+        ← Back to My Portfolio
+      </a>
+    </section>
+
+    
+
   </main>
 
+
   <footer>
-    <p>© 2026 [Your name] · Built with HTML, CSS &amp; JS</p>
+    <p>© 2026 Aria · Built with HTML, CSS &amp; JS</p>
   </footer>
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"890e296de4ab443083747c565b7457a5","r":1,"spa":2}' crossorigin="anonymous"></script>
+
 </body>
 </html>
